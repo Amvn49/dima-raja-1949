@@ -1,0 +1,2024 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RAJA — THE GREEN LEGACY | Raja Club Athletic Documentary</title>
+  <meta name="description" content="A documentary archive exploring the history, legends, Curva Sud Magana supporter culture, Stade Mohammed V, and verified trophies of Raja Club Athletic (founded 1949)." />
+  <meta name="theme-color" content="#060e09" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cairo:wght@400;600;700;800&family=Cinzel:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-deep: #050c08;
+      --bg-surface: #0b1811;
+      --bg-card: #102319;
+      --bg-elevated: #152e21;
+      --raja-green: #006233;
+      --raja-emerald: #00944d;
+      --raja-mint: #34d399;
+      --raja-gold: #d4af37;
+      --raja-gold-soft: rgba(212, 175, 55, 0.25);
+      --text-primary: #f4f7f5;
+      --text-secondary: #b4c7bc;
+      --text-muted: #7c9687;
+      --border-subtle: rgba(255, 255, 255, 0.1);
+      --border-green: rgba(0, 148, 77, 0.35);
+      --font-display: 'Cinzel', Georgia, serif;
+      --font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+
+    html[dir="rtl"] {
+      --font-display: 'Amiri', Georgia, serif;
+      --font-body: 'Cairo', sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--bg-deep);
+      color: var(--text-primary);
+      font-family: var(--font-body);
+    }
+
+    body {
+      background: radial-gradient(circle at 50% 0%, #0d2317 0%, var(--bg-deep) 55%);
+      line-height: 1.65;
+      overflow-x: hidden;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    /* Navigation */
+    .navbar {
+      position: fixed;
+      top: 0;
+      inset-inline: 0;
+      z-index: 1000;
+      background: rgba(5, 12, 8, 0.88);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border-subtle);
+      transition: all 0.3s ease;
+    }
+
+    .nav-inner {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0.85rem 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .brand-stars {
+      color: var(--raja-gold);
+      font-size: 0.85rem;
+      letter-spacing: 2px;
+    }
+
+    .brand-title {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 1.15rem;
+      letter-spacing: 0.06em;
+      color: var(--text-primary);
+    }
+
+    .brand-sub {
+      display: block;
+      font-size: 0.68rem;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--raja-mint);
+      font-family: var(--font-body);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 1.4rem;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-size: 0.88rem;
+      font-weight: 500;
+      color: var(--text-secondary);
+      transition: color 0.2s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--raja-gold);
+    }
+
+    .nav-controls {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .lang-btn {
+      background: var(--bg-card);
+      border: 1px solid var(--raja-gold-soft);
+      color: var(--raja-gold);
+      padding: 0.42rem 0.9rem;
+      border-radius: 999px;
+      font-family: var(--font-body);
+      font-weight: 700;
+      font-size: 0.82rem;
+      cursor: pointer;
+      transition: all 0.25s ease;
+    }
+
+    .lang-btn:hover {
+      background: var(--raja-gold);
+      color: var(--bg-deep);
+    }
+
+    .menu-toggle {
+      display: none;
+      background: transparent;
+      border: 1px solid var(--border-subtle);
+      color: var(--text-primary);
+      padding: 0.4rem 0.65rem;
+      border-radius: 6px;
+      font-size: 1.1rem;
+      cursor: pointer;
+    }
+
+    /* Hero Section */
+    .hero {
+      position: relative;
+      min-height: 96vh;
+      display: flex;
+      align-items: center;
+      padding: 7rem 1.5rem 4rem;
+      overflow: hidden;
+      border-bottom: 1px solid var(--border-green);
+    }
+
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      opacity: 0.34;
+      filter: contrast(1.08) saturate(1.1);
+      transform: scale(1.03);
+    }
+
+    .hero-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(5,12,8,0.72) 0%, rgba(5,12,8,0.65) 45%, rgba(5,12,8,0.98) 100%);
+    }
+
+    .hero-container {
+      position: relative;
+      z-index: 2;
+      max-width: 1280px;
+      margin: 0 auto;
+      width: 100%;
+      display: grid;
+      grid-template-columns: 1.25fr 0.85fr;
+      gap: 3rem;
+      align-items: center;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.35rem 0.9rem;
+      border-radius: 999px;
+      background: rgba(0, 98, 51, 0.35);
+      border: 1px solid var(--border-green);
+      color: var(--raja-mint);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      margin-bottom: 1.25rem;
+    }
+
+    .hero-title {
+      font-family: var(--font-display);
+      font-size: clamp(2.4rem, 5vw, 4.3rem);
+      font-weight: 800;
+      line-height: 1.12;
+      letter-spacing: 0.02em;
+      margin-bottom: 1.25rem;
+      color: var(--text-primary);
+    }
+
+    .hero-title span {
+      color: var(--raja-gold);
+      display: block;
+    }
+
+    .hero-desc {
+      font-size: 1.08rem;
+      color: var(--text-secondary);
+      max-width: 620px;
+      margin-bottom: 2rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-bottom: 2.5rem;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--raja-green), var(--raja-emerald));
+      color: #fff;
+      padding: 0.85rem 1.7rem;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 0.92rem;
+      border: 1px solid rgba(255,255,255,0.18);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 25px rgba(0, 148, 77, 0.35);
+    }
+
+    .btn-secondary {
+      background: rgba(16, 35, 25, 0.75);
+      color: var(--text-primary);
+      padding: 0.85rem 1.7rem;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.92rem;
+      border: 1px solid var(--border-subtle);
+      transition: border-color 0.2s ease;
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--raja-gold);
+    }
+
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border-subtle);
+    }
+
+    .stat-num {
+      font-family: var(--font-display);
+      font-size: 1.7rem;
+      font-weight: 800;
+      color: var(--raja-gold);
+      line-height: 1.1;
+    }
+
+    .stat-label {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      margin-top: 0.25rem;
+    }
+
+    .hero-card {
+      background: rgba(11, 24, 17, 0.88);
+      border: 1px solid var(--raja-gold-soft);
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 24px 60px rgba(0,0,0,0.65);
+    }
+
+    .hero-card img {
+      width: 100%;
+      height: 360px;
+      object-fit: cover;
+      cursor: zoom-in;
+      background: #07120c;
+    }
+
+    .hero-card-caption {
+      padding: 1.1rem 1.25rem;
+      font-size: 0.82rem;
+      color: var(--text-secondary);
+      border-top: 1px solid var(--border-subtle);
+    }
+
+    .hero-card-caption strong {
+      color: var(--raja-gold);
+      display: block;
+      margin-bottom: 0.2rem;
+    }
+
+    /* Sections General */
+    section {
+      padding: 5.5rem 1.5rem;
+      max-width: 1280px;
+      margin: 0 auto;
+    }
+
+    .section-header {
+      margin-bottom: 3rem;
+      max-width: 780px;
+    }
+
+    .section-tag {
+      color: var(--raja-gold);
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      margin-bottom: 0.6rem;
+      display: block;
+    }
+
+    .section-title {
+      font-family: var(--font-display);
+      font-size: clamp(1.85rem, 3.4vw, 2.75rem);
+      font-weight: 700;
+      line-height: 1.2;
+      margin-bottom: 0.9rem;
+    }
+
+    .section-subtitle {
+      color: var(--text-secondary);
+      font-size: 1.02rem;
+    }
+
+    /* Photo Credit Pill */
+    .photo-meta {
+      margin-top: 0.65rem;
+      padding-top: 0.55rem;
+      border-top: 1px solid rgba(255,255,255,0.08);
+      font-size: 0.72rem;
+      color: var(--text-muted);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+    }
+
+    .photo-meta a {
+      color: var(--raja-mint);
+      text-decoration: underline;
+    }
+
+    /* History Timeline */
+    .timeline-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+      gap: 1.75rem;
+    }
+
+    .era-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 14px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.25s ease, border-color 0.25s ease;
+    }
+
+    .era-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--border-green);
+    }
+
+    .era-media {
+      position: relative;
+      height: 220px;
+      background: #07120c;
+      overflow: hidden;
+    }
+
+    .era-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      cursor: zoom-in;
+      transition: transform 0.4s ease;
+    }
+
+    .era-card:hover .era-media img {
+      transform: scale(1.04);
+    }
+
+    .era-year-badge {
+      position: absolute;
+      top: 0.85rem;
+      inset-inline-start: 0.85rem;
+      background: rgba(5, 12, 8, 0.88);
+      border: 1px solid var(--raja-gold);
+      color: var(--raja-gold);
+      padding: 0.28rem 0.75rem;
+      border-radius: 6px;
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 0.82rem;
+    }
+
+    .era-body {
+      padding: 1.4rem;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .era-body h3 {
+      font-family: var(--font-display);
+      font-size: 1.22rem;
+      margin-bottom: 0.65rem;
+      color: var(--text-primary);
+    }
+
+    .era-body p {
+      font-size: 0.92rem;
+      color: var(--text-secondary);
+      margin-bottom: 1rem;
+    }
+
+    /* Filter Pills */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin-bottom: 2rem;
+    }
+
+    .filter-btn {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-secondary);
+      padding: 0.5rem 1.1rem;
+      border-radius: 999px;
+      font-family: var(--font-body);
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .filter-btn.active,
+    .filter-btn:hover {
+      background: var(--raja-green);
+      border-color: var(--raja-emerald);
+      color: #fff;
+    }
+
+    /* Players Grid */
+    .players-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      gap: 1.6rem;
+    }
+
+    .player-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 14px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.25s ease, border-color 0.25s ease;
+    }
+
+    .player-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--raja-gold-soft);
+    }
+
+    .player-photo-wrap {
+      position: relative;
+      height: 270px;
+      background: #07120c;
+      overflow: hidden;
+    }
+
+    .player-photo-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top center;
+      cursor: zoom-in;
+    }
+
+    .player-pos {
+      position: absolute;
+      bottom: 0.75rem;
+      inset-inline-start: 0.75rem;
+      background: rgba(0, 98, 51, 0.92);
+      color: #fff;
+      padding: 0.25rem 0.65rem;
+      border-radius: 5px;
+      font-size: 0.74rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    .player-info {
+      padding: 1.3rem;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .player-info h3 {
+      font-family: var(--font-display);
+      font-size: 1.18rem;
+      margin-bottom: 0.2rem;
+    }
+
+    .player-years {
+      font-size: 0.8rem;
+      color: var(--raja-gold);
+      font-weight: 600;
+      margin-bottom: 0.7rem;
+    }
+
+    .player-bio {
+      font-size: 0.88rem;
+      color: var(--text-secondary);
+      margin-bottom: 1rem;
+    }
+
+    .dossier-btn {
+      width: 100%;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-green);
+      color: var(--raja-mint);
+      padding: 0.55rem;
+      border-radius: 8px;
+      font-family: var(--font-body);
+      font-weight: 600;
+      font-size: 0.84rem;
+      cursor: pointer;
+      transition: background 0.2s ease;
+    }
+
+    .dossier-btn:hover {
+      background: var(--raja-green);
+      color: #fff;
+    }
+
+    /* Archival Honor Roll */
+    .honor-roll {
+      margin-top: 3rem;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: 16px;
+      padding: 2rem;
+    }
+
+    .honor-roll h3 {
+      font-family: var(--font-display);
+      font-size: 1.35rem;
+      color: var(--raja-gold);
+      margin-bottom: 0.5rem;
+    }
+
+    .honor-roll-note {
+      font-size: 0.86rem;
+      color: var(--text-muted);
+      margin-bottom: 1.5rem;
+    }
+
+    .honor-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.2rem;
+    }
+
+    .honor-item {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 10px;
+      padding: 1.15rem;
+    }
+
+    .honor-item h4 {
+      font-family: var(--font-display);
+      font-size: 1.05rem;
+      color: var(--text-primary);
+      margin-bottom: 0.2rem;
+    }
+
+    .honor-item span {
+      display: block;
+      font-size: 0.78rem;
+      color: var(--raja-mint);
+      font-weight: 600;
+      margin-bottom: 0.5rem;
+    }
+
+    .honor-item p {
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+    }
+
+    /* Ultras & Stadium */
+    .dual-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+      gap: 2rem;
+    }
+
+    .culture-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 16px;
+      overflow: hidden;
+    }
+
+    .culture-card img {
+      width: 100%;
+      height: 280px;
+      object-fit: cover;
+      cursor: zoom-in;
+      background: #07120c;
+    }
+
+    .culture-body {
+      padding: 1.6rem;
+    }
+
+    .culture-body h3 {
+      font-family: var(--font-display);
+      font-size: 1.4rem;
+      color: var(--raja-gold);
+      margin-bottom: 0.4rem;
+    }
+
+    .culture-founded {
+      font-size: 0.82rem;
+      color: var(--raja-mint);
+      font-weight: 700;
+      margin-bottom: 0.9rem;
+      display: block;
+    }
+
+    .culture-body p {
+      font-size: 0.92rem;
+      color: var(--text-secondary);
+      margin-bottom: 0.9rem;
+    }
+
+    .disclaimer-box {
+      margin-top: 2rem;
+      padding: 1.1rem 1.4rem;
+      background: rgba(212, 175, 55, 0.08);
+      border-inline-start: 3px solid var(--raja-gold);
+      border-radius: 8px;
+      font-size: 0.86rem;
+      color: var(--text-secondary);
+    }
+
+    /* Stadium Gallery */
+    .stadium-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .stadium-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 12px;
+      overflow: hidden;
+    }
+
+    .stadium-card img {
+      width: 100%;
+      height: 230px;
+      object-fit: cover;
+      cursor: zoom-in;
+      background: #07120c;
+    }
+
+    .stadium-card-body {
+      padding: 1.1rem;
+    }
+
+    .stadium-card-body h4 {
+      font-size: 1rem;
+      margin-bottom: 0.35rem;
+    }
+
+    .stadium-card-body p {
+      font-size: 0.84rem;
+      color: var(--text-secondary);
+    }
+
+    /* Trophies */
+    .trophy-showcase {
+      display: grid;
+      grid-template-columns: 0.9fr 1.3fr;
+      gap: 2rem;
+      align-items: start;
+    }
+
+    .trophy-featured {
+      background: var(--bg-card);
+      border: 1px solid var(--raja-gold-soft);
+      border-radius: 16px;
+      overflow: hidden;
+    }
+
+    .trophy-featured img {
+      width: 100%;
+      height: 360px;
+      object-fit: cover;
+      cursor: zoom-in;
+      background: #07120c;
+    }
+
+    .trophy-featured-body {
+      padding: 1.35rem;
+    }
+
+    .trophy-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.1rem;
+    }
+
+    .trophy-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 12px;
+      padding: 1.25rem;
+    }
+
+    .trophy-count {
+      font-family: var(--font-display);
+      font-size: 2rem;
+      font-weight: 800;
+      color: var(--raja-gold);
+      line-height: 1;
+      margin-bottom: 0.4rem;
+    }
+
+    .trophy-name {
+      font-weight: 700;
+      font-size: 1rem;
+      margin-bottom: 0.35rem;
+    }
+
+    .trophy-years {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+
+    /* Source Index & Footer */
+    footer {
+      border-top: 1px solid var(--border-subtle);
+      background: #030805;
+      padding: 4rem 1.5rem 2.5rem;
+      margin-top: 3rem;
+    }
+
+    .footer-inner {
+      max-width: 1280px;
+      margin: 0 auto;
+    }
+
+    .source-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 0.75rem;
+      margin: 1.5rem 0 2.5rem;
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+
+    .source-list a {
+      color: var(--raja-mint);
+      text-decoration: underline;
+    }
+
+    .footer-bottom {
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border-subtle);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1rem;
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }
+
+    /* Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(2, 6, 4, 0.9);
+      backdrop-filter: blur(8px);
+      z-index: 2000;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 1.5rem;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-box {
+      background: var(--bg-surface);
+      border: 1px solid var(--raja-gold-soft);
+      border-radius: 16px;
+      max-width: 680px;
+      width: 100%;
+      max-height: 90vh;
+      overflow-y: auto;
+      padding: 1.75rem;
+      position: relative;
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 1rem;
+      inset-inline-end: 1rem;
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-primary);
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      font-size: 1.1rem;
+      cursor: pointer;
+    }
+
+    .lightbox-img {
+      width: 100%;
+      max-height: 70vh;
+      object-fit: contain;
+      border-radius: 10px;
+      margin-bottom: 1rem;
+      background: #000;
+    }
+
+    @media (max-width: 960px) {
+      .hero-container,
+      .trophy-showcase {
+        grid-template-columns: 1fr;
+      }
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        inset-inline: 0;
+        background: var(--bg-surface);
+        flex-direction: column;
+        padding: 1.25rem;
+        border-bottom: 1px solid var(--border-subtle);
+      }
+      .nav-links.open {
+        display: flex;
+      }
+      .menu-toggle {
+        display: inline-block;
+      }
+      .dual-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 560px) {
+      .hero-stats {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="nav-inner">
+      <a href="#top" class="brand">
+        <div>
+          <span class="brand-stars">★ ★ ★</span>
+          <span class="brand-title" data-i18n="brandTitle">RAJA — THE GREEN LEGACY</span>
+          <span class="brand-sub" data-i18n="brandSub">Raja Club Athletic • Est. 1949</span>
+        </div>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#history" data-i18n="navHistory">History</a></li>
+        <li><a href="#legends" data-i18n="navLegends">Legends</a></li>
+        <li><a href="#ultras" data-i18n="navUltras">Ultras Culture</a></li>
+        <li><a href="#stadium" data-i18n="navStadium">Stade Mohammed V</a></li>
+        <li><a href="#trophies" data-i18n="navTrophies">Trophies</a></li>
+        <li><a href="#sources" data-i18n="navSources">Photo Credits</a></li>
+      </ul>
+
+      <div class="nav-controls">
+        <button class="lang-btn" id="langToggle" aria-label="Switch Language">العربية</button>
+        <button class="menu-toggle" id="menuToggle" aria-label="Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="top" style="max-width:none;">
+    <img
+      class="hero-bg"
+      data-wiki-file="Mohammed_V_stadium.jpg"
+      data-wiki-width="1600"
+      src="https://commons.wikimedia.org/wiki/Special:FilePath/Mohammed_V_stadium.jpg"
+      alt="Stade Mohammed V in Casablanca"
+    />
+    <div class="hero-overlay"></div>
+
+    <div class="hero-container">
+      <div>
+        <div class="eyebrow" data-i18n="heroEyebrow">DERB SULTAN • CASABLANCA • MARCH 20, 1949</div>
+        <h1 class="hero-title">
+          <span data-i18n="heroTitleMain">RAJA CLUB ATHLETIC</span>
+          <span data-i18n="heroTitleGold">The Green Legacy</span>
+        </h1>
+        <p class="hero-desc" data-i18n="heroDesc">
+          Born in the working-class heart of Derb Sultan as a symbol of Moroccan identity, technical artistry, and popular pride, Raja Club Athletic stands as one of Africa's most storied football institutions.
+        </p>
+        <div class="hero-actions">
+          <a href="#history" class="btn-primary" data-i18n="heroCta1">Explore the 1949–2024 Chronicle</a>
+          <a href="#legends" class="btn-secondary" data-i18n="heroCta2">Meet the Club Legends</a>
+        </div>
+
+        <div class="hero-stats">
+          <div>
+            <div class="stat-num">1949</div>
+            <div class="stat-label" data-i18n="statFounded">Founded in Derb Sultan</div>
+          </div>
+          <div>
+            <div class="stat-num">13</div>
+            <div class="stat-label" data-i18n="statBotola">Botola Pro Titles</div>
+          </div>
+          <div>
+            <div class="stat-num">3×</div>
+            <div class="stat-label" data-i18n="statCaf">CAF Champions League</div>
+          </div>
+          <div>
+            <div class="stat-num">2013</div>
+            <div class="stat-label" data-i18n="statFifa">FIFA Club World Cup Final</div>
+          </div>
+        </div>
+      </div>
+
+      <figure class="hero-card">
+        <img
+          data-wiki-file="Raja_Club_Athletic_gate_with_logo.jpg"
+          data-wiki-width="1000"
+          src="https://commons.wikimedia.org/wiki/Special:FilePath/Raja_Club_Athletic_gate_with_logo.jpg"
+          alt="Raja Club Athletic gate featuring the authentic crest and three golden stars"
+          data-credit="Wikimedia Commons • CC BY-SA 4.0"
+          data-source="https://commons.wikimedia.org/wiki/File:Raja_Club_Athletic_gate_with_logo.jpg"
+          data-caption-en="Authentic Raja Club Athletic crest and three stars at Complexe Sportif Raja-Oasis, Casablanca."
+          data-caption-ar="الشعار الرسمي لنادي الرجاء الرياضي والنجوم الثلاث بمركب الوازيس بالدار البيضاء."
+          onclick="openLightbox(this)"
+        />
+        <figcaption class="hero-card-caption">
+          <strong data-i18n="heroCardTitle">Complexe Sportif Raja-Oasis Emblem</strong>
+          <span data-i18n="heroCardDesc">The eagle crest crowned by three stars representing Raja's three CAF Champions League titles (1989, 1997, 1999).</span>
+          <div class="photo-meta">
+            <span>Wikimedia Commons (CC BY-SA 4.0)</span>
+            <a href="https://commons.wikimedia.org/wiki/File:Raja_Club_Athletic_gate_with_logo.jpg" target="_blank" rel="noopener">File Source ↗</a>
+          </div>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- History Section -->
+  <section id="history">
+    <div class="section-header">
+      <span class="section-tag" data-i18n="histTag">VERIFIED CHRONICLE</span>
+      <h2 class="section-title" data-i18n="histTitle">The History of Raja (1949 – Present)</h2>
+      <p class="section-subtitle" data-i18n="histSub">
+        From secret resistance meetings in Derb Sultan cafés to continental dominance and the 2013 FIFA Club World Cup Final.
+      </p>
+    </div>
+
+    <div class="timeline-grid" id="timelineGrid"></div>
+  </section>
+
+  <!-- Legendary Players Section -->
+  <section id="legends">
+    <div class="section-header">
+      <span class="section-tag" data-i18n="legTag">ICONS OF THE GREEN SHIRT</span>
+      <h2 class="section-title" data-i18n="legTitle">Legendary Players</h2>
+      <p class="section-subtitle" data-i18n="legSub">
+        Generations of captains, playmakers, and champions who defined Raja's expressive style on Moroccan and international pitches.
+      </p>
+    </div>
+
+    <div class="filter-bar" id="playerFilters">
+      <button class="filter-btn active" data-filter="all" data-i18n="filterAll">All Positions</button>
+      <button class="filter-btn" data-filter="defender" data-i18n="filterDef">Defenders</button>
+      <button class="filter-btn" data-filter="midfielder" data-i18n="filterMid">Midfielders</button>
+      <button class="filter-btn" data-filter="forward" data-i18n="filterFwd">Forwards</button>
+    </div>
+
+    <div class="players-grid" id="playersGrid"></div>
+
+    <!-- Archival Honor Roll for legends without verified free-license photos -->
+    <div class="honor-roll">
+      <h3 data-i18n="honorTitle">Founding & 1990s Golden Era Honor Roll (Text Archive)</h3>
+      <p class="honor-roll-note" data-i18n="honorNote">
+        In strict adherence to authentic photography standards, no substitute or unverified images are used for historical icons whose portraits are not openly licensed on Wikimedia Commons.
+      </p>
+      <div class="honor-grid" id="honorGrid"></div>
+    </div>
+  </section>
+
+  <!-- Ultras Culture Section -->
+  <section id="ultras">
+    <div class="section-header">
+      <span class="section-tag" data-i18n="ultrasTag">CURVA SUD MAGANA</span>
+      <h2 class="section-title" data-i18n="ultrasTitle">Supporter & Ultras Culture</h2>
+      <p class="section-subtitle" data-i18n="ultrasSub">
+        Renowned worldwide for polyphonic stadium chants, monumental 3D tifos, and artistic devotion in the southern stand of Stade Mohammed V.
+      </p>
+    </div>
+
+    <div class="dual-grid">
+      <article class="culture-card">
+        <img
+          data-wiki-file="Green_Boys.jpg"
+          data-wiki-width="1000"
+          src="https://commons.wikimedia.org/wiki/Special:FilePath/Green_Boys.jpg"
+          alt="Green Boys 2005 supporter banner and display"
+          data-credit="Wikimedia Commons • CC BY-SA"
+          data-source="https://commons.wikimedia.org/wiki/File:Green_Boys.jpg"
+          data-caption-en="Green Boys 2005 visual identity and supporter banner in the Curva Sud Magana."
+          data-caption-ar="الهوية البصرية لمجموعة غرين بويز 2005 في المدرج الجنوبي المكانة."
+          onclick="openLightbox(this)"
+        />
+        <div class="culture-body">
+          <h3>GREEN BOYS 2005</h3>
+          <span class="culture-founded" data-i18n="gbFounded">Founded: June 21, 2005 • Curva Sud Magana</span>
+          <p data-i18n="gbDesc1">
+            Established in June 2005, Green Boys became Morocco's first organized Ultras group, introducing structured visual choreographies, coordinated two-pole banners, and continuous 90-minute vocal support to Moroccan football.
+          </p>
+          <p data-i18n="gbDesc2">
+            Rooted in Derb Sultan's popular culture, their visual identity blends Celtic-inspired green-and-white typography with intricate hand-painted tifos celebrating Casablanca heritage and Raja's African triumphs.
+          </p>
+          <div class="photo-meta">
+            <span>Wikimedia Commons • Authentic Supporter Photo</span>
+            <a href="https://commons.wikimedia.org/wiki/File:Green_Boys.jpg" target="_blank" rel="noopener">File:Green_Boys.jpg ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="culture-card">
+        <img
+          data-wiki-file="Green_Eagles.jpg"
+          data-wiki-width="1000"
+          src="https://commons.wikimedia.org/wiki/Special:FilePath/Green_Eagles.jpg"
+          alt="Ultras Eagles 2006 display at Stade Mohammed V"
+          data-credit="Wikimedia Commons • CC BY-SA"
+          data-source="https://commons.wikimedia.org/wiki/File:Green_Eagles.jpg"
+          data-caption-en="Ultras Eagles 2006 artistic choreography and visual culture in Casablanca."
+          data-caption-ar="إبداعات وتيفوهات مجموعة ألتراس إيغلز 2006 بمركب محمد الخامس."
+          onclick="openLightbox(this)"
+        />
+        <div class="culture-body">
+          <h3>ULTRAS EAGLES 2006</h3>
+          <span class="culture-founded" data-i18n="ueFounded">Founded: June 6, 2006 • Curva Sud Magana</span>
+          <p data-i18n="ueDesc1">
+            Founded on June 6, 2006, Ultras Eagles elevated stadium artistry in North Africa through large-scale overhead tifos, poetic Arabic and Darija chants, and independent social initiatives across Casablanca neighborhoods.
+          </p>
+          <p data-i18n="ueDesc2">
+            Together with Green Boys in the Curva Sud Magana, Ultras Eagles helped transform Raja home nights at Stade Mohammed V into globally recognized spectacles of musical rhythm and visual storytelling.
+          </p>
+          <div class="photo-meta">
+            <span>Wikimedia Commons • Authentic Supporter Photo</span>
+            <a href="https://commons.wikimedia.org/wiki/File:Green_Eagles.jpg" target="_blank" rel="noopener">File:Green_Eagles.jpg ↗</a>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <div class="disclaimer-box" data-i18n="ultrasDisclaimer">
+      Editorial Notice: RAJA — THE GREEN LEGACY is an independent historical and cultural documentary archive. It is not officially affiliated with Raja Club Athletic, Green Boys 2005, or Ultras Eagles 2006.
+    </div>
+  </section>
+
+  <!-- Stadium & Supporters Section -->
+  <section id="stadium">
+    <div class="section-header">
+      <span class="section-tag" data-i18n="stadTag">THE TEMPLE OF CASABLANCA</span>
+      <h2 class="section-title" data-i18n="stadTitle">Stade Mohammed V & Supporter Atmosphere</h2>
+      <p class="section-subtitle" data-i18n="stadSub">
+        Inaugurated on March 6, 1955 in the Maarif district of Casablanca, Stade Mohammed V ("Donor") is the historic theater of Raja's greatest continental nights.
+      </p>
+    </div>
+
+    <div class="stadium-grid" id="stadiumGrid"></div>
+  </section>
+
+  <!-- Trophies & Achievements Section -->
+  <section id="trophies">
+    <div class="section-header">
+      <span class="section-tag" data-i18n="trophTag">VERIFIED HONORS</span>
+      <h2 class="section-title" data-i18n="trophTitle">Trophies & Achievements</h2>
+      <p class="section-subtitle" data-i18n="trophSub">
+        Official senior titles won by Raja Club Athletic across Moroccan, African, Arab, and international competitions.
+      </p>
+    </div>
+
+    <div class="filter-bar" id="trophyFilters">
+      <button class="filter-btn active" data-tfilter="all" data-i18n="tFilterAll">All Honors</button>
+      <button class="filter-btn" data-tfilter="domestic" data-i18n="tFilterDom">Domestic</button>
+      <button class="filter-btn" data-tfilter="caf" data-i18n="tFilterCaf">CAF Continental</button>
+      <button class="filter-btn" data-tfilter="arab" data-i18n="tFilterArab">Arab & Intercontinental</button>
+    </div>
+
+    <div class="trophy-showcase">
+      <figure class="trophy-featured">
+        <img
+          data-wiki-file="2023-24_Botola_trophy_-_Raja_CA.jpg"
+          data-wiki-width="1000"
+          src="https://commons.wikimedia.org/wiki/Special:FilePath/2023-24_Botola_trophy_-_Raja_CA.jpg"
+          alt="2023-24 Botola Pro Golden Trophy won unbeaten by Raja Club Athletic"
+          data-credit="Wikimedia Commons • CC BY-SA 4.0"
+          data-source="https://commons.wikimedia.org/wiki/File:2023-24_Botola_trophy_-_Raja_CA.jpg"
+          data-caption-en="The 2023–24 Botola Pro Inwi Trophy celebrating Raja Club Athletic's historic unbeaten league campaign (21 wins, 9 draws, 0 losses)."
+          data-caption-ar="درع البطولة الاحترافية لموسم 2023-2024 الذي توج به الرجاء الرياضي دون أي هزيمة (21 فوزاً و9 تعادلات)."
+          onclick="openLightbox(this)"
+        />
+        <figcaption class="trophy-featured-body">
+          <h3 style="font-family:var(--font-display); color:var(--raja-gold); margin-bottom:0.4rem;" data-i18n="invincibleTitle">2023–24 Invincible Botola Pro Trophy</h3>
+          <p style="font-size:0.88rem; color:var(--text-secondary);" data-i18n="invincibleDesc">
+            Raja became the first club in Moroccan league history to complete an entire 30-match season undefeated (72 points), paired with the 2023–24 Moroccan Throne Cup to complete a historic undefeated domestic double.
+          </p>
+          <div class="photo-meta">
+            <span>Wikimedia Commons (CC BY-SA 4.0)</span>
+            <a href="https://commons.wikimedia.org/wiki/File:2023-24_Botola_trophy_-_Raja_CA.jpg" target="_blank" rel="noopener">File Source ↗</a>
+          </div>
+        </figcaption>
+      </figure>
+
+      <div class="trophy-list" id="trophyList"></div>
+    </div>
+  </section>
+
+  <!-- Footer & Photographic Attribution Index -->
+  <footer id="sources">
+    <div class="footer-inner">
+      <h3 style="font-family:var(--font-display); color:var(--raja-gold); font-size:1.3rem;" data-i18n="sourcesTitle">
+        Verified Wikimedia Commons Photographic Archive & Attribution Index
+      </h3>
+      <p style="font-size:0.86rem; color:var(--text-secondary); margin-top:0.35rem;" data-i18n="sourcesSub">
+        Every photograph displayed on this platform is loaded directly from Wikimedia Commons under Creative Commons or Public Domain licenses. Click any source below to inspect original photographer credits and license terms.
+      </p>
+
+      <div class="source-list" id="sourceList"></div>
+
+      <div class="footer-bottom">
+        <span data-i18n="footerCopy">RAJA — THE GREEN LEGACY • Independent Historical Documentary Project</span>
+        <span data-i18n="footerMotto">Dima Raja • 1949 – Forever</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal for Player Dossier & Image Lightbox -->
+  <div class="modal-backdrop" id="modalBackdrop" onclick="closeModal(event)">
+    <div class="modal-box" id="modalBox">
+      <button class="modal-close" onclick="forceCloseModal()" aria-label="Close">✕</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <script>
+    // Reliable Wikimedia API Resolver (fetches exact direct upload.wikimedia.org CDN URLs)
+    const resolvedUrlCache = {};
+
+    async function resolveWikimediaImages() {
+      const imgs = Array.from(document.querySelectorAll("img[data-wiki-file]"));
+      const uniqueFiles = [...new Set(imgs.map(img => img.getAttribute("data-wiki-file")))];
+
+      await Promise.all(uniqueFiles.map(async (fileName) => {
+        if (resolvedUrlCache[fileName]) return;
+        try {
+          const apiUrl = `https://commons.wikimedia.org/w/api.php?action=query&titles=File:${encodeURIComponent(fileName)}&prop=imageinfo&iiprop=url&iiurlwidth=1200&format=json&origin=*`;
+          const res = await fetch(apiUrl);
+          const data = await res.json();
+          const pages = data?.query?.pages || {};
+          const page = Object.values(pages)[0];
+          const info = page?.imageinfo?.[0];
+          if (info) {
+            resolvedUrlCache[fileName] = {
+              thumb: info.thumburl || info.url,
+              full: info.url
+            };
+          }
+        } catch (err) {
+          // Keep Special:FilePath fallback if API is temporarily unreachable
+        }
+      }));
+
+      imgs.forEach(img => {
+        const fileName = img.getAttribute("data-wiki-file");
+        const cached = resolvedUrlCache[fileName];
+        if (cached) {
+          img.src = cached.thumb;
+          img.setAttribute("data-full-src", cached.full);
+        }
+        img.onerror = function() {
+          if (cached && this.src !== cached.full) {
+            this.src = cached.full;
+          } else if (!this.dataset.retried) {
+            this.dataset.retried = "1";
+            this.src = `https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(fileName)}`;
+          }
+        };
+      });
+    }
+
+    function wikiImgUrl(fileName) {
+      return resolvedUrlCache[fileName]?.thumb || `https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(fileName)}`;
+    }
+
+    // Verified Wikimedia Commons Image Registry
+    const WIKI_FILES = [
+      { title: "Raja Club Athletic Gate & Crest", file: "File:Raja_Club_Athletic_gate_with_logo.jpg", url: "https://commons.wikimedia.org/wiki/File:Raja_Club_Athletic_gate_with_logo.jpg" },
+      { title: "Stade Mohammed V Aerial View", file: "File:Mohammed_V_stadium.jpg", url: "https://commons.wikimedia.org/wiki/File:Mohammed_V_stadium.jpg" },
+      { title: "Raja CA Training Camp in Ifrane (1949)", file: "File:Raja_CA_in_Ifrane_1949.jpg", url: "https://commons.wikimedia.org/wiki/File:Raja_CA_in_Ifrane_1949.jpg" },
+      { title: "Raja CA Squad in Casablanca (1950)", file: "File:Raja_CA_in_Casablanca_1950.jpg", url: "https://commons.wikimedia.org/wiki/File:Raja_CA_in_Casablanca_1950.jpg" },
+      { title: "Raja CA Moroccan Champions (2008–09)", file: "File:Raja_CA_Champion_du_Maroc_2008-2009.jpg", url: "https://commons.wikimedia.org/wiki/File:Raja_CA_Champion_du_Maroc_2008-2009.jpg" },
+      { title: "Raja Champion du Maroc (2010–11)", file: "File:Raja_champion_du_Maroc_2011.jpg", url: "https://commons.wikimedia.org/wiki/File:Raja_champion_du_Maroc_2011.jpg" },
+      { title: "Raja 2023–24 Invincible Champions", file: "File:Raja_players_celebrating_their_2023-24_league_title_1.jpg", url: "https://commons.wikimedia.org/wiki/File:Raja_players_celebrating_their_2023-24_league_title_1.jpg" },
+      { title: "Abdellatif Jrindou Portrait", file: "File:Abdellatif_Jrindou.jpg", url: "https://commons.wikimedia.org/wiki/File:Abdellatif_Jrindou.jpg" },
+      { title: "Youssef Safri Portrait", file: "File:Youssef_Safri.jpg", url: "https://commons.wikimedia.org/wiki/File:Youssef_Safri.jpg" },
+      { title: "Mohsine Moutouali Portrait", file: "File:Mohsine_Moutouali.jpg", url: "https://commons.wikimedia.org/wiki/File:Mohsine_Moutouali.jpg" },
+      { title: "Abdelilah Hafidi Portrait", file: "File:Abdelilah_Hafidi.jpg", url: "https://commons.wikimedia.org/wiki/File:Abdelilah_Hafidi.jpg" },
+      { title: "Soufiane Rahimi Portrait", file: "File:Soufiane_Rahimi_2024.jpg", url: "https://commons.wikimedia.org/wiki/File:Soufiane_Rahimi_2024.jpg" },
+      { title: "Houssine Kharja Portrait", file: "File:Houssine_Kharja_2012.jpg", url: "https://commons.wikimedia.org/wiki/File:Houssine_Kharja_2012.jpg" },
+      { title: "Hicham Aboucherouane Portrait", file: "File:Hicham_Aboucherouane.jpg", url: "https://commons.wikimedia.org/wiki/File:Hicham_Aboucherouane.jpg" },
+      { title: "Elamin Erbate Portrait", file: "File:Elamin_Erbate.jpg", url: "https://commons.wikimedia.org/wiki/File:Elamin_Erbate.jpg" },
+      { title: "Ismail Benlamaalem Portrait", file: "File:Ismail_Benlamaalem.jpg", url: "https://commons.wikimedia.org/wiki/File:Ismail_Benlamaalem.jpg" },
+      { title: "Green Boys 2005 Supporter Display", file: "File:Green_Boys.jpg", url: "https://commons.wikimedia.org/wiki/File:Green_Boys.jpg" },
+      { title: "Ultras Eagles 2006 Display", file: "File:Green_Eagles.jpg", url: "https://commons.wikimedia.org/wiki/File:Green_Eagles.jpg" },
+      { title: "Stade Mohammed V Stand View", file: "File:StadeMedV.jpg", url: "https://commons.wikimedia.org/wiki/File:StadeMedV.jpg" },
+      { title: "Raja Supporters Tifo Choreography", file: "File:Raja_tifo.jpg", url: "https://commons.wikimedia.org/wiki/File:Raja_tifo.jpg" },
+      { title: "2023–24 Botola Pro Golden Trophy", file: "File:2023-24_Botola_trophy_-_Raja_CA.jpg", url: "https://commons.wikimedia.org/wiki/File:2023-24_Botola_trophy_-_Raja_CA.jpg" }
+    ];
+
+    const ERAS = [
+      {
+        year: "1949",
+        wikiFile: "Raja_CA_in_Ifrane_1949.jpg",
+        fileUrl: "https://commons.wikimedia.org/wiki/File:Raja_CA_in_Ifrane_1949.jpg",
+        fileLabel: "File:Raja_CA_in_Ifrane_1949.jpg",
+        titleEn: "Foundation in Derb Sultan & Father Jégo",
+        titleAr: "التأسيس بدرب السلطان وفلسفة الأب جيكو",
+        descEn: "Founded on March 20, 1949 at Café Bouya Saleh in Derb Sultan by Moroccan nationalists and trade unionists including Mohamed Naoui, Hajji Ben Abadji, and Boujemaâ Kadri. Coach Kacem Kacemi and iconic tactician Père Jégo instilled Raja's signature short-passing, artistic football philosophy.",
+        descAr: "تأسس النادي في 20 مارس 1949 بمقهى بويا صالح بدرب السلطان على يد وطنيين ونقابيين مغاربة من بينهم محمد الناوي والحاج بن عبادجي وبوجمعة القادري، ليرسخ الأب جيكو أسلوب اللعب الاستعراضي والتمريرات القصيرة."
+      },
+      {
+        year: "1950–1974",
+        wikiFile: "Raja_CA_in_Casablanca_1950.jpg",
+        fileUrl: "https://commons.wikimedia.org/wiki/File:Raja_CA_in_Casablanca_1950.jpg",
+        fileLabel: "File:Raja_CA_in_Casablanca_1950.jpg",
+        titleEn: "Rise Through Divisions & First Throne Cup",
+        titleAr: "الصعود التاريخي وأول كأس للعرش (1974)",
+        descEn: "Raja was the first Moroccan club to earn promotion to the top flight through the 1956 post-independence playoffs. Led by Houmane Jarir, Petchou, and Saïd Ghandi, the Eagles captured their first major silverware by winning the 1974 Moroccan Throne Cup against MAS Fez.",
+        descAr: "كان الرجاء أول نادٍ مغربي يصعد إلى القسم الأول عبر مباريات السد سنة 1956. وبقيادة حمان جرير وبيتشو وسعيد غاندي، توج الفريق بأول لقب كبير بفوزه بكأس العرش سنة 1974 أمام المغرب الفاسي."
+      },
+      {
+        year: "1988–1999",
+        wikiFile: "Raja_CA_Champion_du_Maroc_2008-2009.jpg",
+        fileUrl: "https://commons.wikimedia.org/wiki/File:Raja_CA_Champion_du_Maroc_2008-2009.jpg",
+        fileLabel: "File:Raja_CA_Champion_du_Maroc_2008-2009.jpg",
+        titleEn: "First League Crown & Golden African Dynasty",
+        titleAr: "أول درع للدوري والهيمنة القارية الذهبية",
+        descEn: "After winning their maiden Moroccan championship in 1988, Raja conquered Africa in the 1989 African Cup of Champions Clubs against MC Oran. Between 1996 and 2001, Raja achieved an unprecedented six consecutive Botola titles alongside CAF Champions League triumphs in 1997 and 1999.",
+        descAr: "بعد التتويج بأول بطولة وطنية سنة 1988، اعتلى الرجاء عرش إفريقيا سنة 1989 أمام مولودية وهران، ثم حقق سلسلة تاريخية بستة ألقاب متتالية في البطولة (1996–2001) ولقبي دوري أبطال إفريقيا 1997 و1999."
+      },
+      {
+        year: "2000–2013",
+        wikiFile: "Raja_champion_du_Maroc_2011.jpg",
+        fileUrl: "https://commons.wikimedia.org/wiki/File:Raja_champion_du_Maroc_2011.jpg",
+        fileLabel: "File:Raja_champion_du_Maroc_2011.jpg",
+        titleEn: "First Club World Cup & 2013 Final Run",
+        titleAr: "مونديال الأندية 2000 وملحمة نهائي 2013",
+        descEn: "Raja represented Africa at the inaugural 2000 FIFA Club World Championship in Brazil. In December 2013, as host champions, Raja defeated Auckland City, Monterrey, and Ronaldinho's Atlético Mineiro (3–1) to become the first Arab and North African club to reach the FIFA Club World Cup Final.",
+        descAr: "مثّل الرجاء إفريقيا في أول نسخة لكأس العالم للأندية سنة 2000 بالبرازيل، وفي دجنبر 2013 كتب التاريخ ببلوغ نهائي مونديال الأندية بعد إقصاء أوكلاند سيتي ومونتيري وأتلتيكو مينيرو بقيادة رونالدينيو."
+      },
+      {
+        year: "2018–2024",
+        wikiFile: "Raja_players_celebrating_their_2023-24_league_title_1.jpg",
+        fileUrl: "https://commons.wikimedia.org/wiki/File:Raja_players_celebrating_their_2023-24_league_title_1.jpg",
+        fileLabel: "File:Raja_players_celebrating_their_2023-24_league_title_1.jpg",
+        titleEn: "Continental Renaissance & Unbeaten Double",
+        titleAr: "النهضة القارية وثنائية اللاهزيمة التاريخية (2024)",
+        descEn: "Raja added two CAF Confederation Cups (2018, 2021), the 2019 CAF Super Cup, the 2020 Arab Club Champions Cup, and crowned the 2023–24 season under Josef Zinnbauer by winning the Botola Pro and Throne Cup double without a single defeat across all competitions.",
+        descAr: "أضاف الرجاء لقبي كأس الكونفدرالية الإفريقية (2018 و2021) والسوبر الإفريقي 2019 والبطولة العربية 2020، قبل أن يحقق في موسم 2023-2024 إنجازاً غير مسبوق بالتتويج بالبطولة وكأس العرش دون أي هزيمة."
+      }
+    ];
+
+    const PLAYERS = [
+      {
+        id: "jrindou",
+        posKey: "defender",
+        nameEn: "Abdellatif Jrindou",
+        nameAr: "عبد اللطيف جريندو",
+        posEn: "Center-Back • Captain",
+        posAr: "مدافع أوسط • عميد الفريق",
+        years: "1995–2010",
+        wikiFile: "Abdellatif_Jrindou.jpg",
+        fileUrl: "https://commons.wikimedia.org/wiki/File:Abdellatif_Jrindou.jpg",
+        fileLabel: "File:Abdellatif_Jrindou.jpg",
+        bioEn: "One of the most decorated captains in Raja history, embodying loyalty and defensive leadership across 15 years at the club.",
+        bioAr: "أحد أكثر القادة تتويجاً في تاريخ الرجاء الرياضي، جسّد الوفاء والقيادة الدفاعية طيلة 15 عاماً بقميص النسور.",
+        honorsEn: "7× Botola Pro Champion, 2× CAF Champions League (1997, 1999), 2003 CAF Cup, 2000 CAF Super Cup, 2006 Arab Champions League.",
+        honorsAr: "7 ألقاب بطولة وطنية، 2 دوري أبطال إفريقيا (1997، 1999)، كأس الاتحاد الإفريقي 2003، السوبر الإفريقي 2000، دوري أبطال العرب 2006.",
+        momentEn: "Captained Raja through the 1999 CAF Champions League final triumph in Tunis and lifted the 2009 Botola title before retiring at his boyhood club.",
+        momentAr: "قاد الرجاء للتتويج بدوري أبطال إفريقيا 1999 في تونس ورفع درع البطولة سنة 2009 قبل اعتزاله في ناديه الأم."
+      },
+      {
+        id: "safri",
+        posKey: "midfielder",
+        nameEn: "Youssef Safri",
+        nameAr: "يوسف سفري",
+        posEn: "Defensive Midfielder",
+        posAr: "وسط ميدان دفاعي",
+        years: "1997–2001",
+        wikiFile: "Youssef_Safri.jpg",
+        fileUrl: "https://commons.wikimedia.org/wiki/File:Youssef_Safri.jpg",
+        fileLabel: "File:Youssef_Safri.jpg",
+        bioEn: "Elegant deep-lying playmaker known for tactical intelligence, long-range passing, and dead-ball precision before his Premier League career.",
+        bioAr: "صانع ألعاب متأخر تميز بالذكاء التكتيكي والتمريرات الطويلة الدقيقة قبل احترافه في الدوري الإنجليزي الممتاز.",
+        honorsEn: "4× Botola Pro Champion (1998–2001), 1999 CAF Champions League, 2000 CAF Super Cup, 2000 FIFA Club World Cup participant.",
+        honorsAr: "4 ألقاب بطولة وطنية (1998–2001)، دوري أبطال إفريقيا 1999، السوبر الإفريقي 2000، والمشاركة في مونديال الأندية 2000.",
+        momentEn: "Anchored Raja's midfield against Real Madrid and Corinthians at the 2000 FIFA Club World Championship in São Paulo.",
+        momentAr: "قاد خط وسط الرجاء أمام ريال مدريد وكورينثيانز في كأس العالم للأندية 2000 بالبرازيل."
+      },
+      {
+        id: "moutouali",
+        posKey: "midfielder",
+        nameEn: "Mohsine Moutouali",
+        nameAr: "محسن متولي",
+        posEn: "Attacking Midfielder • Captain",
+        posAr: "صانع ألعاب • عميد الفريق",
+        years: "2007–2014, 2019–2022",
+        wikiFile: "Mohsine_Moutouali.jpg",
+        fileUrl: "https://commons.wikimedia.org/wiki/File:Mohsine_Moutouali.jpg",
+        fileLabel: "File:Mohsine_Moutouali.jpg",
+        bioEn: "An academy graduate and modern Raja icon celebrated for his dribbling flair, Panenka penalties, and decisive leadership in major finals.",
+        bioAr: "خريج مدرسة الرجاء وأيقونة الجيل الحديث، اشتهر بمراوغاته الساحرة وقيادته الحاسمة في النهائيات الكبرى.",
+        honorsEn: "4× Botola Pro Champion (2009, 2011, 2013, 2020), 2012 Throne Cup, 2013 FIFA Club World Cup Finalist, 2021 CAF Confederation Cup, 2020 Arab Champions Cup.",
+        honorsAr: "4 ألقاب بطولة وطنية (2009، 2011، 2013، 2020)، كأس العرش 2012، وصيف مونديال الأندية 2013، كأس الكونفدرالية 2021، البطولة العربية 2020.",
+        momentEn: "Scored a crucial penalty and assisted Raja's third goal in the unforgettable 3–1 semi-final victory over Atlético Mineiro at the 2013 Club World Cup.",
+        momentAr: "سجل ركلة جزاء حاسمة وصنع الهدف الثالث في الفوز التاريخي (3-1) على أتلتيكو مينيرو في نصف نهائي مونديال الأندية 2013."
+      },
+      {
+        id: "hafidi",
+        posKey: "midfielder",
+        nameEn: "Abdelilah Hafidi",
+        nameAr: "عبد الإله الحافيظي",
+        posEn: "Attacking Midfielder",
+        posAr: "وسط ميدان هجومي",
+        years: "2011–2022, 2023",
+        wikiFile: "Abdelilah_Hafidi.jpg",
+        fileUrl: "https://commons.wikimedia.org/wiki/File:Abdelilah_Hafidi.jpg",
+        fileLabel: "File:Abdelilah_Hafidi.jpg",
+        bioEn: "Silky creative playmaker whose vision, first touch, and big-match goals powered Raja's domestic and continental resurgence.",
+        bioAr: "صانع ألعاب موهوب ساهمت رؤيته للملعب وأهدافه الحاسمة في تتويجات الرجاء المحلية والقارية.",
+        honorsEn: "2× Botola Pro Champion (2013, 2020), 2× Throne Cup (2012, 2017), 2× CAF Confederation Cup (2018, 2021), 2019 CAF Super Cup, 2020 Arab Champions Cup.",
+        honorsAr: "لقبا بطولة وطنية (2013، 2020)، لقبا كأس العرش (2012، 2017)، لقبا كأس الكونفدرالية (2018، 2021)، السوبر الإفريقي 2019، البطولة العربية 2020.",
+        momentEn: "Scored a brace in the 2018 CAF Confederation Cup Final first leg in Casablanca and delivered the title-clinching 90th-minute winner in the 2020 Botola finale.",
+        momentAr: "سجل ثنائية في ذهاب نهائي كأس الكونفدرالية 2018، وأحرز هدف حسم لقب البطولة في الدقيقة 90 من موسم 2019-2020."
+      },
+      {
+        id: "rahimi",
+        posKey: "forward",
+        nameEn: "Soufiane Rahimi",
+        nameAr: "سفيان رحيمي",
+        posEn: "Left Winger / Forward",
+        posAr: "جناح أيسر / مهاجم",
+        years: "2018–2021",
+        wikiFile: "Soufiane_Rahimi_2024.jpg",
+        fileUrl: "https://commons.wikimedia.org/wiki/File:Soufiane_Rahimi_2024.jpg",
+        fileLabel: "File:Soufiane_Rahimi_2024.jpg",
+        bioEn: "Raised inside Raja's Oasis complex where his father worked as club kitman, Rahimi rose from academy standout to continental final hero.",
+        bioAr: "نشأ داخل مركب الوازيس حيث عمل والده حاملاً للأمتعة، وتدرج في الفئات السنية ليصبح بطل النهائيات القارية.",
+        honorsEn: "2019–20 Botola Pro Champion, 2× CAF Confederation Cup (2018, 2021), 2019 CAF Super Cup, 2020 Arab Club Champions Cup.",
+        honorsAr: "بطل الدوري المغربي 2019-2020، لقبا كأس الكونفدرالية الإفريقية (2018، 2021)، السوبر الإفريقي 2019، البطولة العربية 2020.",
+        momentEn: "Scored two goals in the 2018 CAF Confederation Cup Final and struck the opening goal in the 2021 final against JS Kabylie before departing for Al Ain.",
+        momentAr: "سجل هدفين في نهائي كأس الكونفدرالية 2018 وافتتح التسجيل في نهائي 2021 أمام شبيبة القبائل."
+      },
+      {
+        id: "aboucherouane",
+        posKey: "forward",
+        nameEn: "Hicham Aboucherouane",
+        nameAr: "هشام بوشروان",
+        posEn: "Forward / Winger",
+        posAr: "مهاجم / جناح",
+        years: "1999–2005, 2010–2011",
+        wikiFile: "Hicham_Aboucherouane.jpg",
+        fileUrl: "https://commons.wikimedia.org/wiki/File:Hicham_Aboucherouane.jpg",
+        fileLabel: "File:Hicham_Aboucherouane.jpg",
+        bioEn: "Explosive left-footed striker renowned for thunderous long-range strikes and decisive goals across African competitions.",
+        bioAr: "مهاجم أعسر اشتهر بتسديداته الصاروخية وأهدافه الحاسمة في المنافسات الإفريقية والعربية.",
+        honorsEn: "3× Botola Pro Champion (2000, 2001, 2011), 2003 CAF Cup Winner, 2002 CAF Champions League Finalist, 2005 Throne Cup.",
+        honorsAr: "3 ألقاب بطولة وطنية (2000، 2001، 2011)، كأس الاتحاد الإفريقي 2003، وصيف دوري أبطال إفريقيا 2002، كأس العرش 2005.",
+        momentEn: "Starred in Raja's triumphant 2003 CAF Cup campaign and returned to help secure the 2010–11 Moroccan league crown.",
+        momentAr: "تألق في تتويج الرجاء بكأس الاتحاد الإفريقي 2003 وعاد ليساهم في إحراز لقب البطولة موسم 2010-2011."
+      },
+      {
+        id: "erbate",
+        posKey: "defender",
+        nameEn: "Elamin Erbate",
+        nameAr: "أمين الرباطي",
+        posEn: "Center-Back",
+        posAr: "مدافع أوسط",
+        years: "2000–2007, 2011–2013",
+        wikiFile: "Elamin_Erbate.jpg",
+        fileUrl: "https://commons.wikimedia.org/wiki/File:Elamin_Erbate.jpg",
+        fileLabel: "File:Elamin_Erbate.jpg",
+        bioEn: "Commanding central defender who formed one of Raja's strongest defensive partnerships in the 2000s and early 2010s.",
+        bioAr: "مدافع صلب شكل أحد أقوى الثنائيات الدفاعية في تاريخ الرجاء خلال الألفية الجديدة وبداية العقد الثاني.",
+        honorsEn: "3× Botola Pro Champion (2001, 2004, 2013), 2003 CAF Cup, 2005 Throne Cup, 2006 Arab Champions League.",
+        honorsAr: "3 ألقاب بطولة وطنية (2001، 2004، 2013)، كأس الاتحاد الإفريقي 2003، كأس العرش 2005، دوري أبطال العرب 2006.",
+        momentEn: "Anchored Raja's backline during the 2003–04 Botola championship and returned in 2012–13 to win another league title.",
+        momentAr: "قاد خط دفاع الرجاء للتتويج ببطولة 2003-2004 وعاد في موسم 2012-2013 ليضيف لقباً جديداً للبطولة."
+      },
+      {
+        id: "benlamaalem",
+        posKey: "defender",
+        nameEn: "Ismail Benlamaalem",
+        nameAr: "إسماعيل بلمعلم",
+        posEn: "Center-Back",
+        posAr: "مدافع أوسط",
+        years: "2009–2015, 2017–2018",
+        wikiFile: "Ismail_Benlamaalem.jpg",
+        fileUrl: "https://commons.wikimedia.org/wiki/File:Ismail_Benlamaalem.jpg",
+        fileLabel: "File:Ismail_Benlamaalem.jpg",
+        bioEn: "Homegrown academy defender prized for aerial dominance and composure during Raja's 2011 and 2013 title-winning seasons.",
+        bioAr: "مدافع خريج مدرسة النادي تميز بقوته في الكرات الهوائية وصلابته خلال تتويجات 2011 و2013.",
+        honorsEn: "2× Botola Pro Champion (2011, 2013), 2× Throne Cup (2012, 2017), 2013 FIFA Club World Cup Finalist.",
+        honorsAr: "لقبا بطولة وطنية (2011، 2013)، لقبا كأس العرش (2012، 2017)، وصيف كأس العالم للأندية 2013.",
+        momentEn: "Started in defense during Raja's historic run to the 2013 FIFA Club World Cup Final in Marrakech.",
+        momentAr: "شارك أساسياً في خط الدفاع خلال الملحمة التاريخية للرجاء نحو نهائي مونديال الأندية 2013 بمراكش."
+      },
+      {
+        id: "kharja",
+        posKey: "midfielder",
+        nameEn: "Houssine Kharja",
+        nameAr: "حسين خرجة",
+        posEn: "Central Midfielder • Moroccan Football Ambassador",
+        posAr: "وسط ميدان • سفير الكرة المغربية",
+        years: "Morocco Captain (2003–2015)",
+        wikiFile: "Houssine_Kharja_2012.jpg",
+        fileUrl: "https://commons.wikimedia.org/wiki/File:Houssine_Kharja_2012.jpg",
+        fileLabel: "File:Houssine_Kharja_2012.jpg",
+        bioEn: "Longtime Atlas Lions captain (78 caps) who represented AS Roma, Inter Milan, and Fiorentina, and played alongside Raja icons in Moroccan national team campaigns.",
+        bioAr: "عميد المنتخب الوطني المغربي السابق (78 مباراة دولية) ونجم روما وإنتر ميلان وفيورنتينا، تقاسم الملاعب الدولية مع جيل نجوم الرجاء.",
+        honorsEn: "2004 Africa Cup of Nations Finalist with Morocco, 2011 Coppa Italia Winner (Inter Milan).",
+        honorsAr: "وصيف كأس أمم إفريقيا 2004 مع المنتخب المغربي، وبطل كأس إيطاليا 2011 مع إنتر ميلان.",
+        momentEn: "Captained Morocco at the 2012 Africa Cup of Nations alongside Raja defensive pillar Ismail Benlamaalem.",
+        momentAr: "قاد المنتخب المغربي في كأس أمم إفريقيا 2012 إلى جانب مدافع الرجاء إسماعيل بلمعلم."
+      }
+    ];
+
+    const HONOR_ROLL = [
+      {
+        nameEn: "Abdelmajid Dolmy (1953–2017)",
+        nameAr: "عبد المجيد الظلمي (1953–2017)",
+        roleEn: "Midfielder • 'El Maestro' • 1971–1987, 1990–1991",
+        roleAr: "وسط ميدان • المايسترو • 1971–1987، 1990–1991",
+        descEn: "Icon of Moroccan football elegance; won 3 Moroccan Throne Cups with Raja (1974, 1977, 1982) and received the 1992 UNESCO Fair Play Trophy.",
+        descAr: "أيقونة الأناقة الكروية المغربية؛ توج بثلاثة ألقاب لكأس العرش مع الرجاء (1974، 1977، 1982) ونال جائزة اليونسكو للروح الرياضية سنة 1992."
+      },
+      {
+        nameEn: "Mustapha Moustawdae",
+        nameAr: "مصطفى مستودع",
+        roleEn: "Forward • 1988–2000",
+        roleAr: "مهاجم • 1988–2000",
+        descEn: "Prolific Derb Sultan striker who won 6 Botola titles, 3 CAF Champions Leagues (1989, 1997, 1999), and scored against Real Madrid at the 2000 FIFA Club World Cup.",
+        descAr: "هداف ابن درب السلطان، توج بـ6 ألقاب بطولة و3 ألقاب دوري أبطال إفريقيا (1989، 1997، 1999) وسجل هدفاً في مرمى ريال مدريد بمونديال الأندية 2000."
+      },
+      {
+        nameEn: "Salaheddine Bassir",
+        nameAr: "صلاح الدين بصير",
+        roleEn: "Striker • 1990–1996",
+        roleAr: "مهاجم • 1990–1996",
+        descEn: "Raja academy product whose clinical finishing powered the 1995–96 Botola and Throne Cup double before starring for Deportivo La Coruña and Morocco at World Cup 1998.",
+        descAr: "خريج مدرسة الرجاء، قاد الفريق لثنائية البطولة وكأس العرش موسم 1995-1996 قبل التألق مع ديبورتيفو لاكورونيا والمنتخب المغربي في مونديال 1998."
+      },
+      {
+        nameEn: "Mustapha Chadli",
+        nameAr: "مصطفى الشاذلي",
+        roleEn: "Goalkeeper • 1995–2005",
+        roleAr: "حارس مرمى • 1995–2005",
+        descEn: "Legendary penalty-saving goalkeeper who anchored Raja's 1997 and 1999 CAF Champions League triumphs—saving two penalties in the 1999 final shootout in Tunis.",
+        descAr: "حارس مرمى أسطوري قاد الرجاء للتتويج بدوري أبطال إفريقيا 1997 و1999، حيث تصدى لركلتي ترجيح حاسمتين في نهائي 1999 بتونس."
+      }
+    ];
+
+    const STADIUM_PHOTOS = [
+      {
+        wikiFile: "Mohammed_V_stadium.jpg",
+        fileUrl: "https://commons.wikimedia.org/wiki/File:Mohammed_V_stadium.jpg",
+        fileLabel: "File:Mohammed_V_stadium.jpg",
+        titleEn: "Stade Mohammed V — Aerial Panorama",
+        titleAr: "مركب محمد الخامس — إطلالة بانورامية",
+        descEn: "Located in the heart of Casablanca's Maarif district, the historic arena hosts Raja's Botola clashes, Casablanca Derbies, and CAF Champions League nights.",
+        descAr: "يقع في قلب حي المعاريف بالدار البيضاء، ويحتضن مباريات الرجاء في البطولة والديربي البيضاوي وليالي دوري أبطال إفريقيا."
+      },
+      {
+        wikiFile: "StadeMedV.jpg",
+        fileUrl: "https://commons.wikimedia.org/wiki/File:StadeMedV.jpg",
+        fileLabel: "File:StadeMedV.jpg",
+        titleEn: "The Stands of 'Donor'",
+        titleAr: "مدرجات ملعب دونور",
+        descEn: "Affectionately called 'Donor' (Stade d'Honneur) by Casablancans, the stadium's bowl acoustics amplify Raja's supporter songs across the city.",
+        descAr: "يلقبه البيضاويون بـ 'دونور'، وتتميز هندسته الدائرية بصدى صوتي فريد يضاعف أهازيج جماهير الرجاء."
+      },
+      {
+        wikiFile: "Raja_tifo.jpg",
+        fileUrl: "https://commons.wikimedia.org/wiki/File:Raja_tifo.jpg",
+        fileLabel: "File:Raja_tifo.jpg",
+        titleEn: "Monumental Supporter Tifo",
+        titleAr: "تيفو جماهيري ضخم بالمدرجات",
+        descEn: "Full-stand visual choreographies created by Raja supporters blend artistic storytelling, club history, and emerald-and-white color harmony.",
+        descAr: "لوحات فنية تغطي المدرجات بالكامل من إبداع جماهير الرجاء، تمزج بين السرد التاريخي وتناغم اللونين الأخضر والأبيض."
+      }
+    ];
+
+    const TROPHIES = [
+      {
+        cat: "domestic",
+        count: "13",
+        nameEn: "Botola Pro (Moroccan League)",
+        nameAr: "البطولة الاحترافية المغربية",
+        years: "1988, 1996, 1997, 1998, 1999, 2000, 2001, 2004, 2009, 2011, 2013, 2020, 2024 (Unbeaten)"
+      },
+      {
+        cat: "domestic",
+        count: "9",
+        nameEn: "Moroccan Throne Cup (Coupe du Trône)",
+        nameAr: "كأس العرش المغربي",
+        years: "1974, 1977, 1982, 1996, 2002, 2005, 2012, 2017, 2024"
+      },
+      {
+        cat: "caf",
+        count: "3",
+        nameEn: "CAF Champions League",
+        nameAr: "دوري أبطال إفريقيا",
+        years: "1989, 1997, 1999"
+      },
+      {
+        cat: "caf",
+        count: "2",
+        nameEn: "CAF Confederation Cup",
+        nameAr: "كأس الكونفدرالية الإفريقية",
+        years: "2018, 2021"
+      },
+      {
+        cat: "caf",
+        count: "2",
+        nameEn: "CAF Super Cup",
+        nameAr: "كأس السوبر الإفريقي",
+        years: "2000, 2019"
+      },
+      {
+        cat: "caf",
+        count: "1",
+        nameEn: "CAF Cup",
+        nameAr: "كأس الاتحاد الإفريقي",
+        years: "2003"
+      },
+      {
+        cat: "arab",
+        count: "2",
+        nameEn: "Arab Club Champions Cup",
+        nameAr: "كأس العرب للأندية الأبطال",
+        years: "2006, 2020"
+      },
+      {
+        cat: "arab",
+        count: "1",
+        nameEn: "Afro-Asian Club Championship",
+        nameAr: "الكأس الأفروآسيوية للأندية",
+        years: "1998"
+      },
+      {
+        cat: "arab",
+        count: "★",
+        nameEn: "FIFA Club World Cup Silver Medal",
+        nameAr: "وصيف كأس العالم للأندية (فيفا)",
+        years: "2013 Finalist (Morocco)"
+      }
+    ];
+
+    const I18N = {
+      en: {
+        brandTitle: "RAJA — THE GREEN LEGACY",
+        brandSub: "Raja Club Athletic • Est. 1949",
+        navHistory: "History",
+        navLegends: "Legends",
+        navUltras: "Ultras Culture",
+        navStadium: "Stade Mohammed V",
+        navTrophies: "Trophies",
+        navSources: "Photo Credits",
+        heroEyebrow: "DERB SULTAN • CASABLANCA • MARCH 20, 1949",
+        heroTitleMain: "RAJA CLUB ATHLETIC",
+        heroTitleGold: "The Green Legacy",
+        heroDesc: "Born in the working-class heart of Derb Sultan as a symbol of Moroccan identity, technical artistry, and popular pride, Raja Club Athletic stands as one of Africa's most storied football institutions.",
+        heroCta1: "Explore the 1949–2024 Chronicle",
+        heroCta2: "Meet the Club Legends",
+        statFounded: "Founded in Derb Sultan",
+        statBotola: "Botola Pro Titles",
+        statCaf: "CAF Champions League",
+        statFifa: "FIFA Club World Cup Final",
+        heroCardTitle: "Complexe Sportif Raja-Oasis Emblem",
+        heroCardDesc: "The eagle crest crowned by three stars representing Raja's three CAF Champions League titles (1989, 1997, 1999).",
+        histTag: "VERIFIED CHRONICLE",
+        histTitle: "The History of Raja (1949 – Present)",
+        histSub: "From secret resistance meetings in Derb Sultan cafés to continental dominance and the 2013 FIFA Club World Cup Final.",
+        legTag: "ICONS OF THE GREEN SHIRT",
+        legTitle: "Legendary Players",
+        legSub: "Generations of captains, playmakers, and champions who defined Raja's expressive style on Moroccan and international pitches.",
+        filterAll: "All Positions",
+        filterDef: "Defenders",
+        filterMid: "Midfielders",
+        filterFwd: "Forwards",
+        honorTitle: "Founding & 1990s Golden Era Honor Roll (Text Archive)",
+        honorNote: "In strict adherence to authentic photography standards, no substitute or unverified images are used for historical icons whose portraits are not openly licensed on Wikimedia Commons.",
+        ultrasTag: "CURVA SUD MAGANA",
+        ultrasTitle: "Supporter & Ultras Culture",
+        ultrasSub: "Renowned worldwide for polyphonic stadium chants, monumental 3D tifos, and artistic devotion in the southern stand of Stade Mohammed V.",
+        gbFounded: "Founded: June 21, 2005 • Curva Sud Magana",
+        gbDesc1: "Established in June 2005, Green Boys became Morocco's first organized Ultras group, introducing structured visual choreographies, coordinated two-pole banners, and continuous 90-minute vocal support to Moroccan football.",
+        gbDesc2: "Rooted in Derb Sultan's popular culture, their visual identity blends Celtic-inspired green-and-white typography with intricate hand-painted tifos celebrating Casablanca heritage and Raja's African triumphs.",
+        ueFounded: "Founded: June 6, 2006 • Curva Sud Magana",
+        ueDesc1: "Founded on June 6, 2006, Ultras Eagles elevated stadium artistry in North Africa through large-scale overhead tifos, poetic Arabic and Darija chants, and independent social initiatives across Casablanca neighborhoods.",
+        ueDesc2: "Together with Green Boys in the Curva Sud Magana, Ultras Eagles helped transform Raja home nights at Stade Mohammed V into globally recognized spectacles of musical rhythm and visual storytelling.",
+        ultrasDisclaimer: "Editorial Notice: RAJA — THE GREEN LEGACY is an independent historical and cultural documentary archive. It is not officially affiliated with Raja Club Athletic, Green Boys 2005, or Ultras Eagles 2006.",
+        stadTag: "THE TEMPLE OF CASABLANCA",
+        stadTitle: "Stade Mohammed V & Supporter Atmosphere",
+        stadSub: "Inaugurated on March 6, 1955 in the Maarif district of Casablanca, Stade Mohammed V ('Donor') is the historic theater of Raja's greatest continental nights.",
+        trophTag: "VERIFIED HONORS",
+        trophTitle: "Trophies & Achievements",
+        trophSub: "Official senior titles won by Raja Club Athletic across Moroccan, African, Arab, and international competitions.",
+        tFilterAll: "All Honors",
+        tFilterDom: "Domestic",
+        tFilterCaf: "CAF Continental",
+        tFilterArab: "Arab & Intercontinental",
+        invincibleTitle: "2023–24 Invincible Botola Pro Trophy",
+        invincibleDesc: "Raja became the first club in Moroccan league history to complete an entire 30-match season undefeated (72 points), paired with the 2023–24 Moroccan Throne Cup to complete a historic undefeated domestic double.",
+        sourcesTitle: "Verified Wikimedia Commons Photographic Archive & Attribution Index",
+        sourcesSub: "Every photograph displayed on this platform is loaded directly from Wikimedia Commons under Creative Commons or Public Domain licenses. Click any source below to inspect original photographer credits and license terms.",
+        footerCopy: "RAJA — THE GREEN LEGACY • Independent Historical Documentary Project",
+        footerMotto: "Dima Raja • 1949 – Forever",
+        dossierBtn: "Open Career Dossier",
+        honorsHeading: "Major Honors at Raja",
+        momentHeading: "Memorable Moment"
+      },
+      ar: {
+        brandTitle: "الرجاء — الإرث الأخضر",
+        brandSub: "نادي الرجاء الرياضي • تأسس سنة 1949",
+        navHistory: "التاريخ",
+        navLegends: "الأساطير",
+        navUltras: "ثقافة الألتراس",
+        navStadium: "مركب محمد الخامس",
+        navTrophies: "الألقاب",
+        navSources: "مصادر الصور",
+        heroEyebrow: "درب السلطان • الدار البيضاء • 20 مارس 1949",
+        heroTitleMain: "نادي الرجاء الرياضي",
+        heroTitleGold: "الإرث الأخضر الخالد",
+        heroDesc: "وُلد نادي الرجاء الرياضي في قلب درب السلطان الشعبي كرمز للهوية الوطنية المغربية، والفرجة الكروية الراقية، والفخر الجماهيري، ليصبح أحد أعرق أندية كرة القدم في إفريقيا والعالم العربي.",
+        heroCta1: "اكتشف السجل التاريخي (1949–2024)",
+        heroCta2: "تعرّف على أساطير النادي",
+        statFounded: "التأسيس بدرب السلطان",
+        statBotola: "لقب البطولة الوطنية",
+        statCaf: "دوري أبطال إفريقيا",
+        statFifa: "نهائي مونديال الأندية",
+        heroCardTitle: "شعار مركب الوازيس — نادي الرجاء الرياضي",
+        heroCardDesc: "شعار النسر المتوج بالنجوم الثلاث التي ترمز لألقاب الرجاء الثلاثة في دوري أبطال إفريقيا (1989، 1997، 1999).",
+        histTag: "السجل التاريخي الموثق",
+        histTitle: "تاريخ نادي الرجاء الرياضي (1949 – الحاضر)",
+        histSub: "من اجتماعات التأسيس الوطنية في مقاهي درب السلطان إلى الزعامة القارية ونهائي كأس العالم للأندية 2013.",
+        legTag: "رموز القميص الأخضر",
+        legTitle: "أساطير الرجاء الرياضي",
+        legSub: "أجيال من القادة وصناع اللعب والهدافين الذين رسموا هوية اللعب الرجاوي الجميل في الملاعب المغربية والدولية.",
+        filterAll: "جميع المراكز",
+        filterDef: "المدافعون",
+        filterMid: "وسط الميدان",
+        filterFwd: "المهاجمون",
+        honorTitle: "سجل الشرف لجيل التأسيس والتسعينيات (أرشيف نصي)",
+        honorNote: "التزاماً صارماً بمعايير الأصالة الفوتوغرافية، لم يتم استخدام أي صور بديلة أو غير موثقة للأساطير الذين لا تتوفر لهم صور مرخصة على ويكيميديا كومنز.",
+        ultrasTag: "المدرج الجنوبي — المكانة",
+        ultrasTitle: "ثقافة الجماهير والألتراس",
+        ultrasSub: "تشتهر جماهير الرجاء عالمياً بأهازيجها المتناغمة، ولوحات التيفو ثلاثية الأبعاد، وشغفها الفني في المدرج الجنوبي لمركب محمد الخامس.",
+        gbFounded: "تأسست في: 21 يونيو 2005 • كورفا سود مكانة",
+        gbDesc1: "تأسست مجموعة غرين بويز في يونيو 2005 كأول مجموعة ألتراس منظمة في المغرب، وأدخلت ثقافة التيفوهات المنسقة والتشجيع المتواصل طيلة 90 دقيقة إلى الملاعب المغربية.",
+        gbDesc2: "تستمد المجموعة هويتها البصرية من الثقافة الشعبية لدرب السلطان، حيث تمزج بين الخطوط الخضراء والبيضاء والتيفوهات المرسومة يدوياً احتفاءً بتاريخ الدار البيضاء وإنجازات الرجاء القارية.",
+        ueFounded: "تأسست في: 6 يونيو 2006 • كورفا سود مكانة",
+        ueDesc1: "تأسست مجموعة ألتراس إيغلز في 6 يونيو 2006، وساهمت في الارتقاء بالفن الجماهيري في شمال إفريقيا عبر التيفوهات الضخمة والأهازيج الشعرية والمبادرات الاجتماعية المستقلة.",
+        ueDesc2: "جنباً إلى جنب مع غرين بويز في المكانة، حولت إيغلز ليالي الرجاء في مركب محمد الخامس إلى لوحات إبداعية عالمية في الإيقاع الموسيقي والسرد البصري.",
+        ultrasDisclaimer: "تنويه تحريري: موقع (الرجاء — الإرث الأخضر) هو مشروع أرشيف وثائقي وثقافي مستقل، ولا يرتبط بأي صفة رسمية بنادي الرجاء الرياضي أو بمجموعتي غرين بويز 2005 وألتراس إيغلز 2006.",
+        stadTag: "معبد كرة القدم البيضاوية",
+        stadTitle: "مركب محمد الخامس وأجواء المدرجات",
+        stadSub: "افتُتح مركب محمد الخامس (دونور) في 6 مارس 1955 بحي المعاريف بالدار البيضاء، وهو المسرح التاريخي لأعظم ملاحم الرجاء القارية.",
+        trophTag: "خزينة الألقاب الموثقة",
+        trophTitle: "الألقاب والإنجازات الرسمية",
+        trophSub: "الألقاب الرسمية التي توج بها الفريق الأول لنادي الرجاء الرياضي محلياً وقارياً وعربياً ودولياً.",
+        tFilterAll: "جميع الألقاب",
+        tFilterDom: "الألقاب المحلية",
+        tFilterCaf: "الألقاب الإفريقية",
+        tFilterArab: "العربية والدولية",
+        invincibleTitle: "درع البطولة الاحترافية الذهبي (دوري اللاهزيمة 2023–2024)",
+        invincibleDesc: "أصبح الرجاء أول نادٍ في تاريخ الدوري المغربي ينهي موسماً كاملاً من 30 مباراة دون أي هزيمة (72 نقطة)، مرفوقاً بكأس العرش لتحقيق ثنائية تاريخية خالية من الهزائم.",
+        sourcesTitle: "فهرس الصور الموثقة ومصادر ويكيميديا كومنز",
+        sourcesSub: "جميع الصور المعروضة في هذه المنصة مستمدة مباشرة من أرشيف ويكيميديا كومنز وفق تراخيص المشاع الإبداعي. اضغط على أي رابط للاطلاع على بيانات المصور والترخيص.",
+        footerCopy: "الرجاء — الإرث الأخضر • مشروع توثيقي تاريخي مستقل",
+        footerMotto: "ديما رجاء • 1949 – إلى الأبد",
+        dossierBtn: "عرض السيرة الكاملة",
+        honorsHeading: "أبرز الألقاب مع الرجاء",
+        momentHeading: "لحظة خالدة"
+      }
+    };
+
+    let currentLang = "en";
+    let currentPlayerFilter = "all";
+    let currentTrophyFilter = "all";
+
+    function renderDynamicSections() {
+      const isAr = currentLang === "ar";
+      const t = I18N[currentLang];
+
+      // 1. Timeline
+      const timelineGrid = document.getElementById("timelineGrid");
+      timelineGrid.innerHTML = ERAS.map(era => `
+        <article class="era-card">
+          <div class="era-media">
+            <img
+              data-wiki-file="${era.wikiFile}"
+              src="${wikiImgUrl(era.wikiFile)}"
+              alt="${isAr ? era.titleAr : era.titleEn}"
+              data-source="${era.fileUrl}"
+              data-caption-en="${era.titleEn} — ${era.descEn}"
+              data-caption-ar="${era.titleAr} — ${era.descAr}"
+              onclick="openLightbox(this)"
+            />
+            <span class="era-year-badge">${era.year}</span>
+          </div>
+          <div class="era-body">
+            <div>
+              <h3>${isAr ? era.titleAr : era.titleEn}</h3>
+              <p>${isAr ? era.descAr : era.descEn}</p>
+            </div>
+            <div class="photo-meta">
+              <span>Wikimedia Commons</span>
+              <a href="${era.fileUrl}" target="_blank" rel="noopener">${era.fileLabel} ↗</a>
+            </div>
+          </div>
+        </article>
+      `).join("");
+
+      // 2. Players
+      const playersGrid = document.getElementById("playersGrid");
+      const filteredPlayers = currentPlayerFilter === "all"
+        ? PLAYERS
+        : PLAYERS.filter(p => p.posKey === currentPlayerFilter);
+
+      playersGrid.innerHTML = filteredPlayers.map(p => `
+        <article class="player-card">
+          <div class="player-photo-wrap">
+            <img
+              data-wiki-file="${p.wikiFile}"
+              src="${wikiImgUrl(p.wikiFile)}"
+              alt="${isAr ? p.nameAr : p.nameEn}"
+              data-source="${p.fileUrl}"
+              data-caption-en="${p.nameEn} (${p.years}) — ${p.bioEn}"
+              data-caption-ar="${p.nameAr} (${p.years}) — ${p.bioAr}"
+              onclick="openLightbox(this)"
+            />
+            <span class="player-pos">${isAr ? p.posAr : p.posEn}</span>
+          </div>
+          <div class="player-info">
+            <div>
+              <h3>${isAr ? p.nameAr : p.nameEn}</h3>
+              <div class="player-years">${p.years}</div>
+              <p class="player-bio">${isAr ? p.bioAr : p.bioEn}</p>
+            </div>
+            <div>
+              <button class="dossier-btn" onclick="openPlayerDossier('${p.id}')">${t.dossierBtn}</button>
+              <div class="photo-meta">
+                <span>Wikimedia Commons</span>
+                <a href="${p.fileUrl}" target="_blank" rel="noopener">Source ↗</a>
+              </div>
+            </div>
+          </div>
+        </article>
+      `).join("");
+
+      // 3. Honor Roll
+      const honorGrid = document.getElementById("honorGrid");
+      honorGrid.innerHTML = HONOR_ROLL.map(h => `
+        <div class="honor-item">
+          <h4>${isAr ? h.nameAr : h.nameEn}</h4>
+          <span>${isAr ? h.roleAr : h.roleEn}</span>
+          <p>${isAr ? h.descAr : h.descEn}</p>
+        </div>
+      `).join("");
+
+      // 4. Stadium Gallery
+      const stadiumGrid = document.getElementById("stadiumGrid");
+      stadiumGrid.innerHTML = STADIUM_PHOTOS.map(s => `
+        <article class="stadium-card">
+          <img
+            data-wiki-file="${s.wikiFile}"
+            src="${wikiImgUrl(s.wikiFile)}"
+            alt="${isAr ? s.titleAr : s.titleEn}"
+            data-source="${s.fileUrl}"
+            data-caption-en="${s.titleEn} — ${s.descEn}"
+            data-caption-ar="${s.titleAr} — ${s.descAr}"
+            onclick="openLightbox(this)"
+          />
+          <div class="stadium-card-body">
+            <h4>${isAr ? s.titleAr : s.titleEn}</h4>
+            <p>${isAr ? s.descAr : s.descEn}</p>
+            <div class="photo-meta">
+              <span>Wikimedia Commons</span>
+              <a href="${s.fileUrl}" target="_blank" rel="noopener">${s.fileLabel} ↗</a>
+            </div>
+          </div>
+        </article>
+      `).join("");
+
+      // 5. Trophies
+      const trophyList = document.getElementById("trophyList");
+      const filteredTrophies = currentTrophyFilter === "all"
+        ? TROPHIES
+        : TROPHIES.filter(tr => tr.cat === currentTrophyFilter);
+
+      trophyList.innerHTML = filteredTrophies.map(tr => `
+        <div class="trophy-card">
+          <div class="trophy-count">${tr.count}</div>
+          <div class="trophy-name">${isAr ? tr.nameAr : tr.nameEn}</div>
+          <div class="trophy-years">${tr.years}</div>
+        </div>
+      `).join("");
+
+      // 6. Sources Index
+      const sourceList = document.getElementById("sourceList");
+      sourceList.innerHTML = WIKI_FILES.map(f => `
+        <div>• <strong>${f.title}:</strong> <a href="${f.url}" target="_blank" rel="noopener">${f.file}</a></div>
+      `).join("");
+
+      // Resolve all images via Wikimedia Commons API
+      resolveWikimediaImages();
+    }
+
+    function applyTranslations() {
+      const isAr = currentLang === "ar";
+      document.documentElement.lang = currentLang;
+      document.documentElement.dir = isAr ? "rtl" : "ltr";
+      document.getElementById("langToggle").textContent = isAr ? "English" : "العربية";
+
+      document.querySelectorAll("[data-i18n]").forEach(el => {
+        const key = el.getAttribute("data-i18n");
+        if (I18N[currentLang][key]) {
+          el.textContent = I18N[currentLang][key];
+        }
+      });
+
+      renderDynamicSections();
+    }
+
+    // Lightbox & Modal Handlers
+    function openLightbox(imgEl) {
+      const isAr = currentLang === "ar";
+      const caption = isAr ? imgEl.getAttribute("data-caption-ar") : imgEl.getAttribute("data-caption-en");
+      const source = imgEl.getAttribute("data-source");
+      const fullSrc = imgEl.getAttribute("data-full-src") || imgEl.src;
+      const modalContent = document.getElementById("modalContent");
+
+      modalContent.innerHTML = `
+        <img class="lightbox-img" src="${fullSrc}" alt="${imgEl.alt}" />
+        <p style="font-size:0.95rem; color:var(--text-primary); margin-bottom:0.75rem;">${caption || imgEl.alt}</p>
+        <div class="photo-meta">
+          <span>Verified Wikimedia Commons Archive</span>
+          <a href="${source}" target="_blank" rel="noopener">Open Original Wikimedia File Page ↗</a>
+        </div>
+      `;
+      document.getElementById("modalBackdrop").classList.add("open");
+    }
+
+    function openPlayerDossier(id) {
+      const p = PLAYERS.find(item => item.id === id);
+      if (!p) return;
+      const isAr = currentLang === "ar";
+      const t = I18N[currentLang];
+      const modalContent = document.getElementById("modalContent");
+
+      modalContent.innerHTML = `
+        <div style="display:grid; grid-template-columns: 160px 1fr; gap:1.25rem; align-items:center; margin-bottom:1.25rem;">
+          <img src="${wikiImgUrl(p.wikiFile)}" alt="${isAr ? p.nameAr : p.nameEn}" style="width:160px; height:190px; object-fit:cover; object-position:top; border-radius:10px; border:1px solid var(--raja-gold-soft);" />
+          <div>
+            <span style="color:var(--raja-mint); font-size:0.78rem; font-weight:700; text-transform:uppercase;">${isAr ? p.posAr : p.posEn}</span>
+            <h3 style="font-family:var(--font-display); font-size:1.55rem; margin:0.2rem 0;">${isAr ? p.nameAr : p.nameEn}</h3>
+            <div style="color:var(--raja-gold); font-weight:700; font-size:0.88rem;">${p.years}</div>
+          </div>
+        </div>
+        <p style="color:var(--text-secondary); font-size:0.94rem; margin-bottom:1.1rem;">${isAr ? p.bioAr : p.bioEn}</p>
+        <div style="background:var(--bg-card); padding:1rem; border-radius:10px; border:1px solid var(--border-subtle); margin-bottom:0.9rem;">
+          <strong style="color:var(--raja-gold); display:block; margin-bottom:0.3rem; font-size:0.86rem;">${t.honorsHeading}</strong>
+          <p style="font-size:0.88rem; color:var(--text-primary);">${isAr ? p.honorsAr : p.honorsEn}</p>
+        </div>
+        <div style="background:var(--bg-card); padding:1rem; border-radius:10px; border:1px solid var(--border-subtle); margin-bottom:0.9rem;">
+          <strong style="color:var(--raja-mint); display:block; margin-bottom:0.3rem; font-size:0.86rem;">${t.momentHeading}</strong>
+          <p style="font-size:0.88rem; color:var(--text-secondary);">${isAr ? p.momentAr : p.momentEn}</p>
+        </div>
+        <div class="photo-meta">
+          <span>Wikimedia Commons Portrait</span>
+          <a href="${p.fileUrl}" target="_blank" rel="noopener">${p.fileLabel} ↗</a>
+        </div>
+      `;
+      document.getElementById("modalBackdrop").classList.add("open");
+    }
+
+    function closeModal(e) {
+      if (e.target.id === "modalBackdrop") {
+        forceCloseModal();
+      }
+    }
+
+    function forceCloseModal() {
+      document.getElementById("modalBackdrop").classList.remove("open");
+    }
+
+    // Event Listeners
+    document.getElementById("langToggle").addEventListener("click", () => {
+      currentLang = currentLang === "en" ? "ar" : "en";
+      applyTranslations();
+    });
+
+    document.getElementById("menuToggle").addEventListener("click", () => {
+      document.getElementById("navLinks").classList.toggle("open");
+    });
+
+    document.querySelectorAll("#playerFilters .filter-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll("#playerFilters .filter-btn").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        currentPlayerFilter = btn.getAttribute("data-filter");
+        renderDynamicSections();
+      });
+    });
+
+    document.querySelectorAll("#trophyFilters .filter-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll("#trophyFilters .filter-btn").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        currentTrophyFilter = btn.getAttribute("data-tfilter");
+        renderDynamicSections();
+      });
+    });
+
+    document.addEventListener("keydown", e => {
+      if (e.key === "Escape") forceCloseModal();
+    });
+
+    // Initial Render
+    applyTranslations();
+  </script>
+</body>
+</html>
